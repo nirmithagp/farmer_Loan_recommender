@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+<head>
+  <title>Tech Job Portal</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    .job-card { border: 1px solid #ccc; padding: 10px; margin: 10px 0; border-radius: 5px; }
+    input, select, button { padding: 5px; margin: 5px; }
+    .message-danger { color: red; }
+    .message-success { color: green; }
+  </style>
+</head>
+<body>
+<nav>
+  <a href="/">Home</a> |
+  <a href="/logout">Logout</a>
+</nav>
+  {% if messages %}
+    {% for category, message in messages %}
+      <div class="message-{% if category=='danger' %}danger{% else %}success{% endif %}">
+        {{ message }}
+      </div>
+    {% endfor %}
+  {% endif %}
+{% endwith %}
+  {% endif %}
+{% endwith %}
+{% block content %}{% endblock %}
+</body>
+</html>

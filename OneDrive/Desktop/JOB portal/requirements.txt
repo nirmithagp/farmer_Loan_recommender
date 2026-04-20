@@ -1,0 +1,23 @@
+# Flask Backend
+Flask==3.0.3
+Flask-Login==0.6.3
+Werkzeug==3.0.4
+
+# Database
+mysql-connector-python==9.0.0
+Flask-MySQLdb==2.0.0
+SQLAlchemy==2.0.36
+
+# Scraping
+beautifulsoup4==4.12.3
+requests==2.32.3
+
+# Data Handling
+pandas==2.2.3
+openpyxl==3.1.5  # for Excel export
+
+# Concurrency
+concurrent-log-handler==0.9.24
+
+# Utility
+python-dotenv==1.0.0
